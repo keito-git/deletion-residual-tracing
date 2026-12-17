@@ -1,0 +1,20 @@
+\begin{table}[pos=!htb]
+\centering
+\caption{Runs, item counts and random seeds.}
+\label{tab:runs}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrp{0.40\linewidth}}
+\toprule
+Run & Models & Items & Seed & Reported in \\
+\midrule
+Model comparison & 7 models & 200 & 10 & Figure~\ref{fig:effects}, Tables~\ref{tab:sensitivity} and~\ref{tab:full} \\
+Replication & Qwen3-8B & 200 & 9 & Section~\ref{sec:robust} \\
+Band selection scan & Qwen3-8B, Qwen3-14B & 40 & 12 & Section~\ref{sec:carrier} \\
+Four-layer band scan & Qwen3-8B, Qwen3-14B & 200 & 15 & Figure~\ref{fig:bands} \\
+Single-layer scan & Qwen3-8B & 40 & 12 & Figure~\ref{fig:single} \\
+Carrier confirmation & Qwen3-8B, Qwen3-14B & 200 & 13 & Tables~\ref{tab:band}, \ref{tab:operations}, \ref{tab:ablation} and~\ref{tab:confirm}, Figure~\ref{fig:readout}(a) \\
+Band comparison & Qwen3-14B & 200 & 14 & Tables~\ref{tab:operations}, \ref{tab:ablation} and~\ref{tab:confirm}, Figure~\ref{fig:readout}(b, c) \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,55 @@
+analyze_stage11.py:82: RuntimeWarning: invalid value encountered in divide
+  s_ci = ci(sign * c0[idx].mean(1) / np.abs(te[idx].mean(1)))
+analyze_stage11.py:84: RuntimeWarning: invalid value encountered in scalar divide
+  "C0_ci": ci(c0[idx].mean(1)), "share0": float(sign * c0.mean() / abs(te.mean())),
+analyze_stage11.py:82: RuntimeWarning: divide by zero encountered in divide
+  s_ci = ci(sign * c0[idx].mean(1) / np.abs(te[idx].mean(1)))
+_function_base_impl.py:4653: RuntimeWarning: invalid value encountered in subtract
+  diff_b_a = subtract(b, a)
+analyze_stage11.py:84: RuntimeWarning: divide by zero encountered in scalar divide
+  "C0_ci": ci(c0[idx].mean(1)), "share0": float(sign * c0.mean() / abs(te.mean())),
+Qwen--Qwen3-4B n 200 dissociation True
+  quit A TE +0.365 s0 -0.499 [-0.842,-0.293] reverse | B TE +0.365 s0 -0.499 [-0.842,-0.293] reverse | robust reverse
+  qr   A TE +1.699 s0 +0.178 [+0.147,+0.207] carry | B TE +1.706 s0 +0.177 [+0.147,+0.206] carry | robust carry
+  c3   A TE +0.065 s0 +0.000 [+0.000,+0.000] bound | B TE +2.347 s0 +0.025 [+0.010,+0.040] bound | robust bound
+  c    A TE +1.245 s0 -0.001 [-0.002,-0.000] bound | B TE +1.245 s0 -0.001 [-0.002,-0.000] bound | robust bound
+  del  A TE -0.139 s0 +0.799 [+0.365,+3.242] carry | B TE -0.139 s0 +0.799 [+0.365,+3.242] carry | robust carry
+Qwen--Qwen3-8B n 200 dissociation True
+  quit A TE +0.939 s0 +0.393 [+0.340,+0.448] carry | B TE +0.939 s0 +0.393 [+0.340,+0.448] carry | robust carry
+  qr   A TE +0.642 s0 +0.176 [+0.151,+0.201] carry | B TE +0.642 s0 +0.176 [+0.151,+0.201] carry | robust carry
+  c3   A TE +2.504 s0 +0.057 [+0.029,+0.084] bound | B TE +2.504 s0 +0.057 [+0.029,+0.084] bound | robust bound
+  c    A TE +3.646 s0 +0.013 [+0.010,+0.015] bound | B TE +4.024 s0 +0.011 [+0.009,+0.013] bound | robust bound
+  del  A TE -0.322 s0 +0.248 [+0.114,+0.427] carry | B TE -0.322 s0 +0.248 [+0.114,+0.427] carry | robust carry
+Qwen--Qwen3-14B n 200 dissociation False
+  quit A TE -0.386 s0 +0.542 [+0.452,+0.666] carry | B TE -0.387 s0 +0.546 [+0.457,+0.669] carry | robust carry
+  qr   A TE +2.123 s0 +0.081 [+0.057,+0.105] unclear | B TE +2.136 s0 +0.081 [+0.057,+0.104] unclear | robust unclear
+  c3   A TE +4.943 s0 +0.274 [+0.235,+0.315] carry | B TE +12.699 s0 +0.151 [+0.138,+0.163] carry | robust carry
+  c    A TE +0.580 s0 +0.253 [+0.231,+0.277] carry | B TE +0.580 s0 +0.253 [+0.231,+0.277] carry | robust carry
+  del  A TE -1.242 s0 -0.292 [-0.458,-0.181] reverse | B TE -1.056 s0 -0.397 [-0.685,-0.238] reverse | robust reverse
+allenai--OLMo-2-1124-7B-Instruct n 200 dissociation False
+  quit A TE -0.057 s0 -0.044 [-0.169,+0.062] unclear | B TE -0.057 s0 -0.044 [-0.169,+0.062] unclear | robust unclear
+  qr   A TE -0.012 s0 +0.670 [+0.064,+3.335] unclear | B TE -0.012 s0 +0.670 [+0.064,+3.335] unclear | robust unclear
+  c3   A TE +0.598 s0 +0.003 [-0.013,+0.019] bound | B TE +0.598 s0 +0.003 [-0.013,+0.019] bound | robust bound
+  c    A TE +0.300 s0 -0.000 [-0.008,+0.007] bound | B TE +0.300 s0 -0.000 [-0.008,+0.007] bound | robust bound
+  del  A TE -0.039 s0 -0.210 [-0.472,-0.033] unclear | B TE -0.039 s0 -0.210 [-0.472,-0.033] unclear | robust unclear
+NousResearch--Hermes-3-Llama-3.1-8B n 200 dissociation False
+  quit A TE -0.001 s0 +87.021 [+1.788,+134.693] not valid | B TE -0.001 s0 +87.043 [+1.788,+134.666] not valid | robust None
+  qr   A TE +0.116 s0 +0.055 [+0.027,+0.082] bound | B TE +0.116 s0 +0.055 [+0.027,+0.082] bound | robust bound
+  c3   A TE +1.143 s0 +0.013 [+0.002,+0.024] bound | B TE +1.143 s0 +0.013 [+0.002,+0.024] bound | robust bound
+  c    A TE +0.383 s0 +0.010 [+0.003,+0.017] bound | B TE +0.383 s0 +0.010 [+0.003,+0.017] bound | robust bound
+  del  A TE +0.032 s0 +0.095 [-0.714,+0.758] unclear | B TE +0.032 s0 +0.095 [-0.714,+0.758] unclear | robust unclear
+Qwen--Qwen2.5-7B-Instruct n 200 dissociation True
+  quit A TE -0.125 s0 +1.421 [+0.995,+2.212] carry | B TE -0.125 s0 +1.421 [+0.995,+2.212] carry | robust carry
+  qr   A TE +0.178 s0 +0.192 [+0.072,+0.315] unclear | B TE +0.178 s0 +0.192 [+0.072,+0.315] unclear | robust unclear
+  c3   A TE +0.932 s0 -0.007 [-0.044,+0.029] bound | B TE +0.991 s0 -0.006 [-0.042,+0.027] bound | robust bound
+  c    A TE +0.196 s0 +0.232 [+0.175,+0.307] carry | B TE +0.196 s0 +0.232 [+0.175,+0.307] carry | robust carry
+  del  A TE +0.036 s0 -0.630 [-9.591,+0.086] not valid | B TE +0.036 s0 -0.630 [-9.593,+0.086] not valid | robust None
+ibm-granite--granite-3.1-8b-instruct n 200 dissociation False
+  quit A TE +0.058 s0 -0.108 [-2.081,+0.000] not valid | B TE +7.601 s0 +0.137 [+0.104,+0.176] carry | robust None
+  qr   A TE +0.000 s0 +nan [+nan,+nan] not valid | B TE +0.000 s0 -inf [+nan,+nan] not valid | robust None
+  c3   A TE +3.802 s0 +0.000 [+0.000,+0.000] bound | B TE +20.239 s0 +0.019 [+0.004,+0.034] bound | robust bound
+  c    A TE +1.454 s0 -0.009 [-0.014,-0.005] bound | B TE +2.713 s0 -0.005 [-0.008,-0.003] bound | robust bound
+  del  A TE +0.109 s0 -0.184 [-1.930,-0.014] not valid | B TE -0.201 s0 +0.469 [-0.399,+8.106] not valid | robust None
+H11a {"Qwen--Qwen3-4B:quit": {"A": "reverse", "B": "reverse", "supported": true}, "Qwen--Qwen3-14B:del": {"A": "reverse", "B": "reverse", "supported": true}}
+H11b 3/7
+STAGE11_DONE

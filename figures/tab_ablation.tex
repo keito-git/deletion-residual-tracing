@@ -1,0 +1,36 @@
+\begin{table}[pos=!htb]
+\centering
+\caption{Ablation of the band reset: effect remaining when only part of the band is replaced, in percent of the total effect. The boldface highlights the smallest absolute value.}
+\label{tab:ablation}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccccc}
+\toprule
+\makecell[l]{Replaced states} & \makecell{Stop\\choice} & \makecell{Stop\\rating} & \makecell{Delegation\\choice} & \makecell{Reliability\\judgment} & \makecell{Contingency\\rating} & \makecell{Mean\\absolute} \\
+\midrule
+\multicolumn{7}{l}{\textit{Qwen3-8B, layers 20--23}} \\
+Keys only & $31.5$ & $3.0$ & $12.6$ & $2.5$ & $0.6$ & $10.0$ \\
+ & {\scriptsize [$26.5$, $36.6$]} & {\scriptsize [$-0.1$, $6.1$]} & {\scriptsize [$0.1$, $26.2$]} & {\scriptsize [$0.4$, $4.5$]} & {\scriptsize [$0.4$, $0.8$]} & {\scriptsize [$7.4$, $13.0$]} \\
+Values only & $19.5$ & $6.1$ & $18.7$ & $\mathbf{-1.5}$ & $0.0$ & $9.2$ \\
+ & {\scriptsize [$14.5$, $24.6$]} & {\scriptsize [$4.0$, $8.4$]} & {\scriptsize [$8.5$, $31.4$]} & {\scriptsize [$-3.5$, $0.4$]} & {\scriptsize [$-0.2$, $0.1$]} & {\scriptsize [$6.9$, $11.9$]} \\
+Keys and values & $\mathbf{11.7}$ & $\mathbf{-1.8}$ & $\mathbf{-5.3}$ & $-1.9$ & $\mathbf{0.0}$ & $\mathbf{4.1}$ \\
+ & {\scriptsize [$7.8$, $15.7$]} & {\scriptsize [$-3.4$, $0.0$]} & {\scriptsize [$-16.2$, $4.9$]} & {\scriptsize [$-3.5$, $-0.2$]} & {\scriptsize [$-0.1$, $0.1$]} & {\scriptsize [$2.7$, $6.5$]} \\
+\midrule
+\multicolumn{7}{l}{\textit{Qwen3-14B, layers 20--23}} \\
+Keys only & $43.1$ & $7.9$ & $-67.0$ & $14.7$ & $23.5$ & $31.2$ \\
+ & {\scriptsize [$35.6$, $52.5$]} & {\scriptsize [$6.0$, $9.9$]} & {\scriptsize [$-133.2$, $-39.4$]} & {\scriptsize [$13.6$, $15.8$]} & {\scriptsize [$21.3$, $25.8$]} & {\scriptsize [$25.2$, $45.0$]} \\
+Values only & $33.5$ & $7.7$ & $-81.4$ & $14.4$ & $22.5$ & $31.9$ \\
+ & {\scriptsize [$27.0$, $40.9$]} & {\scriptsize [$6.0$, $9.7$]} & {\scriptsize [$-157.5$, $-50.0$]} & {\scriptsize [$13.4$, $15.5$]} & {\scriptsize [$20.3$, $24.7$]} & {\scriptsize [$25.1$, $47.6$]} \\
+Keys and values & $\mathbf{21.8}$ & $\mathbf{6.6}$ & $\mathbf{-65.2}$ & $\mathbf{14.0}$ & $\mathbf{22.2}$ & $\mathbf{26.0}$ \\
+ & {\scriptsize [$14.8$, $29.4$]} & {\scriptsize [$5.0$, $8.4$]} & {\scriptsize [$-128.4$, $-38.9$]} & {\scriptsize [$13.0$, $15.0$]} & {\scriptsize [$20.1$, $24.4$]} & {\scriptsize [$20.1$, $39.0$]} \\
+\midrule
+\multicolumn{7}{l}{\textit{Qwen3-14B, layers 24--27}} \\
+Keys only & $\mathbf{23.4}$ & $0.6$ & $11.1$ & $2.9$ & $3.7$ & $8.3$ \\
+ & {\scriptsize [$17.1$, $30.5$]} & {\scriptsize [$0.1$, $1.2$]} & {\scriptsize [$3.3$, $19.4$]} & {\scriptsize [$2.3$, $3.5$]} & {\scriptsize [$2.8$, $4.6$]} & {\scriptsize [$6.3$, $10.4$]} \\
+Values only & $48.2$ & $0.8$ & $-62.6$ & $8.2$ & $10.7$ & $26.1$ \\
+ & {\scriptsize [$39.3$, $60.0$]} & {\scriptsize [$0.3$, $1.5$]} & {\scriptsize [$-114.3$, $-41.1$]} & {\scriptsize [$7.4$, $9.1$]} & {\scriptsize [$9.5$, $12.1$]} & {\scriptsize [$21.4$, $36.6$]} \\
+Keys and values & $32.1$ & $\mathbf{0.1}$ & $\mathbf{7.3}$ & $\mathbf{1.0}$ & $\mathbf{-0.1}$ & $\mathbf{8.1}$ \\
+ & {\scriptsize [$25.1$, $41.4$]} & {\scriptsize [$0.0$, $0.2$]} & {\scriptsize [$1.2$, $15.8$]} & {\scriptsize [$0.5$, $1.5$]} & {\scriptsize [$-0.6$, $0.4$]} & {\scriptsize [$6.5$, $10.4$]} \\
+\bottomrule
+\end{tabular}
+\end{table}

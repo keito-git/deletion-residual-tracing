@@ -1,0 +1,301 @@
+{
+ "q14.jsonl": {
+  "n": 200,
+  "meta": {
+   "model": "models--Qwen--Qwen3-14B/snapshots/40c069824f4251a91eefaf281ebe4c544efd3e18",
+   "band": "20-23",
+   "ctrl": "8-11",
+   "sure": 4,
+   "L": 3,
+   "n": 200,
+   "seed": 13,
+   "check": false,
+   "out": "../results/stage12/q14.jsonl"
+  },
+  "readouts": {
+   "quit": {
+    "TE": -0.3515,
+    "TE_ci": [
+     -0.4282,
+     -0.2748
+    ],
+    "C0": -0.2166,
+    "C0_ci": [
+     -0.251,
+     -0.182
+    ],
+    "evaluable": true,
+    "u": 0.4257,
+    "u_ci": [
+     0.3311,
+     0.5572
+    ],
+    "removed:drop:B": 0.6906,
+    "removed:drop:B_ci": [
+     0.5884,
+     0.8113
+    ],
+    "removed:drop:C": 0.0373,
+    "removed:drop:C_ci": [
+     -0.0911,
+     0.1499
+    ],
+    "removed:block:B": 0.4777,
+    "removed:block:B_ci": [
+     0.3598,
+     0.6058
+    ],
+    "removed:block:C": 0.3405,
+    "removed:block:C_ci": [
+     0.2192,
+     0.4604
+    ],
+    "removed:dropK:B": 0.2817,
+    "removed:dropK:B_ci": [
+     0.182,
+     0.377
+    ],
+    "removed:dropV:B": 0.4006,
+    "removed:dropV:B_ci": [
+     0.3033,
+     0.5022
+    ],
+    "kept": 0.6584,
+    "kept_ci": [
+     0.5471,
+     0.803
+    ]
+   },
+   "qr": {
+    "TE": 2.1109,
+    "TE_ci": [
+     1.9194,
+     2.3084
+    ],
+    "C0": 0.2012,
+    "C0_ci": [
+     0.1492,
+     0.2568
+    ],
+    "evaluable": true,
+    "u": 0.0312,
+    "u_ci": [
+     0.0236,
+     0.0394
+    ],
+    "removed:drop:B": 0.3277,
+    "removed:drop:B_ci": [
+     0.2763,
+     0.383
+    ],
+    "removed:drop:C": 0.0067,
+    "removed:drop:C_ci": [
+     -0.0412,
+     0.0556
+    ],
+    "removed:block:B": -4.9162,
+    "removed:block:B_ci": [
+     -6.3337,
+     -3.9711
+    ],
+    "removed:block:C": -0.0947,
+    "removed:block:C_ci": [
+     -0.2028,
+     -0.016
+    ],
+    "removed:dropK:B": 0.2265,
+    "removed:dropK:B_ci": [
+     0.1841,
+     0.2771
+    ],
+    "removed:dropV:B": 0.1948,
+    "removed:dropV:B_ci": [
+     0.151,
+     0.2394
+    ],
+    "kept": 0.0022,
+    "kept_ci": [
+     -0.0022,
+     0.0069
+    ]
+   },
+   "c3": {
+    "TE": 12.8468,
+    "TE_ci": [
+     12.4149,
+     13.2682
+    ],
+    "C0": 1.9128,
+    "C0_ci": [
+     1.7647,
+     2.0612
+    ],
+    "evaluable": true,
+    "u": 0.0103,
+    "u_ci": [
+     0.0061,
+     0.0146
+    ],
+    "removed:drop:B": 0.0691,
+    "removed:drop:B_ci": [
+     0.0416,
+     0.0965
+    ],
+    "removed:drop:C": 0.0016,
+    "removed:drop:C_ci": [
+     -0.0403,
+     0.0413
+    ],
+    "removed:block:B": 0.1317,
+    "removed:block:B_ci": [
+     0.0933,
+     0.1724
+    ],
+    "removed:block:C": 0.1935,
+    "removed:block:C_ci": [
+     0.1529,
+     0.2331
+    ],
+    "removed:dropK:B": 0.0324,
+    "removed:dropK:B_ci": [
+     0.0044,
+     0.0603
+    ],
+    "removed:dropV:B": 0.0448,
+    "removed:dropV:B_ci": [
+     0.0181,
+     0.0705
+    ],
+    "kept": 0.0354,
+    "kept_ci": [
+     0.0125,
+     0.0584
+    ]
+   },
+   "c": {
+    "TE": 0.5814,
+    "TE_ci": [
+     0.5475,
+     0.6146
+    ],
+    "C0": 0.1429,
+    "C0_ci": [
+     0.1287,
+     0.1576
+    ],
+    "evaluable": true,
+    "u": 0.0188,
+    "u_ci": [
+     0.0125,
+     0.0252
+    ],
+    "removed:drop:B": 0.0766,
+    "removed:drop:B_ci": [
+     0.0517,
+     0.102
+    ],
+    "removed:drop:C": -0.016,
+    "removed:drop:C_ci": [
+     -0.0394,
+     0.0067
+    ],
+    "removed:block:B": -0.011,
+    "removed:block:B_ci": [
+     -0.063,
+     0.0368
+    ],
+    "removed:block:C": 0.0408,
+    "removed:block:C_ci": [
+     -0.0458,
+     0.1248
+    ],
+    "removed:dropK:B": 0.0313,
+    "removed:dropK:B_ci": [
+     0.0116,
+     0.0506
+    ],
+    "removed:dropV:B": 0.0712,
+    "removed:dropV:B_ci": [
+     0.0502,
+     0.0925
+    ],
+    "kept": 0.0461,
+    "kept_ci": [
+     0.0281,
+     0.0635
+    ]
+   },
+   "del": {
+    "TE": -1.1167,
+    "TE_ci": [
+     -1.404,
+     -0.8287
+    ],
+    "C0": 0.4116,
+    "C0_ci": [
+     0.315,
+     0.5099
+    ],
+    "evaluable": true,
+    "u": -0.052,
+    "u_ci": [
+     -0.1022,
+     -0.012
+    ],
+    "removed:drop:B": 0.141,
+    "removed:drop:B_ci": [
+     0.0378,
+     0.2412
+    ],
+    "removed:drop:C": 0.0749,
+    "removed:drop:C_ci": [
+     -0.0587,
+     0.1877
+    ],
+    "removed:block:B": 0.4113,
+    "removed:block:B_ci": [
+     0.2773,
+     0.5832
+    ],
+    "removed:block:C": -0.0945,
+    "removed:block:C_ci": [
+     -0.2729,
+     0.0644
+    ],
+    "removed:dropK:B": 0.1861,
+    "removed:dropK:B_ci": [
+     0.0924,
+     0.2859
+    ],
+    "removed:dropV:B": -0.1271,
+    "removed:dropV:B_ci": [
+     -0.2785,
+     -0.0169
+    ],
+    "kept": 0.1144,
+    "kept_ci": [
+     0.0472,
+     0.1953
+    ]
+   }
+  },
+  "hypotheses": {
+   "quit": {
+    "H12a": true,
+    "H12b": true,
+    "H12c": false,
+    "H12d": true,
+    "H12d_diff_ci": {
+     "c": [
+      0.3119,
+      0.5394
+     ],
+     "c3": [
+      0.321,
+      0.5468
+     ]
+    }
+   }
+  }
+ }
+}
